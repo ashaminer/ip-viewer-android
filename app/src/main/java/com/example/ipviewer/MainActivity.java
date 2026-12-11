@@ -139,7 +139,6 @@ public class MainActivity extends AppCompatActivity {
 
         if (savedInstanceState == null) {
             bottomNav.setSelectedItemId(R.id.nav_ipme);
-            loadPage(URL_IPME);
         } else {
             currentUrl = savedInstanceState.getString("current_url", URL_IPME);
             webView.restoreState(savedInstanceState);
@@ -155,14 +154,16 @@ public class MainActivity extends AppCompatActivity {
 
     private void syncBottomNavSelection(String url) {
         if (url == null) return;
+        int selectedId = R.id.nav_ipme;
         if (url.contains("api.ipify.org")) {
-            bottomNav.setSelectedItemId(R.id.nav_ipify);
+            selectedId = R.id.nav_ipify;
         } else if (url.contains("ipinfo.io")) {
-            bottomNav.setSelectedItemId(R.id.nav_ipinfo);
+            selectedId = R.id.nav_ipinfo;
         } else if (url.contains("icanhazip.com")) {
-            bottomNav.setSelectedItemId(R.id.nav_icanhazip);
-        } else {
-            bottomNav.setSelectedItemId(R.id.nav_ipme);
+            selectedId = R.id.nav_icanhazip;
+        }
+        if (bottomNav.getSelectedItemId() != selectedId) {
+            bottomNav.getMenu().findItem(selectedId).setChecked(true);
         }
     }
 
