@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">IP Viewer</string>
     <string name="load_error">صفحه بارگذاری نشد. لطفاً اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.</string>
+    <string name="nav_ipme">IP.me</string>
+    <string name="nav_ipify">ipify</string>
+    <string name="nav_ipinfo">IPinfo</string>
+    <string name="nav_icanhazip">ICanHazIP</string>
 </resources>
