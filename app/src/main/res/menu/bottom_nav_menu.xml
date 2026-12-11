@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
+        android:id="@+id/nav_whatismyipaddress"
+        android:icon="@drawable/ic_nav_ip"
+        android:title="@string/nav_whatismyipaddress" />
+    <item
+        android:id="@+id/nav_whatismyip"
+        android:icon="@drawable/ic_nav_ip"
+        android:title="@string/nav_whatismyip" />
+    <item
         android:id="@+id/nav_ipme"
         android:icon="@drawable/ic_nav_ip"
         android:title="@string/nav_ipme" />
     <item
-        android:id="@+id/nav_ipify"
-        android:icon="@drawable/ic_nav_ip"
-        android:title="@string/nav_ipify" />
-    <item
-        android:id="@+id/nav_ipinfo"
-        android:icon="@drawable/ic_nav_ip"
-        android:title="@string/nav_ipinfo" />
-    <item
-        android:id="@+id/nav_icanhazip"
-        android:icon="@drawable/ic_nav_ip"
-        android:title="@string/nav_icanhazip" />
+        android:id="@+id/nav_apps"
+        android:icon="@drawable/ic_nav_apps"
+        android:title="@string/nav_apps" />
 </menu>

@@ -1,8 +1,15 @@
 <resources>
     <string name="app_name">IP Viewer</string>
     <string name="load_error">صفحه بارگذاری نشد. لطفاً اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.</string>
-    <string name="nav_ipme">IP.me</string>
-    <string name="nav_ipify">ipify</string>
-    <string name="nav_ipinfo">IPinfo</string>
-    <string name="nav_icanhazip">ICanHazIP</string>
+    <string name="nav_ipme">ip.me</string>
+    <string name="nav_whatismyipaddress">WMIPA</string>
+    <string name="nav_whatismyip">WhatIsMyIP</string>
+    <string name="nav_apps">Apps</string>
+    <string name="menu_add_app">+ افزودن اپ نصب‌شده</string>
+    <string name="menu_no_apps">اپی اضافه نشده</string>
+    <string name="dialog_pick_app">یک اپ انتخاب کنید</string>
+    <string name="app_added">اپ اضافه شد</string>
+    <string name="app_already_added">این اپ قبلاً اضافه شده است</string>
+    <string name="no_launchable_apps">اپ قابل اجرایی پیدا نشد</string>
+    <string name="cannot_open_app">امکان باز کردن این اپ وجود ندارد</string>
 </resources>
