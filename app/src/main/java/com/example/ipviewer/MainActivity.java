@@ -340,18 +340,6 @@ public class MainActivity extends AppCompatActivity {
     protected void onDestroy() {
         if (webView != null) {
             webView.destroy();
-
-    @Override
-    protected void onSaveInstanceState(Bundle outState) {
-        super.onSaveInstanceState(outState);
-        outState.putString("current_url", currentUrl);
-        webView.saveState(outState);
-    }
-
-    @Override
-    protected void onDestroy() {
-        if (webView != null) {
-            webView.destroy();
         }
         super.onDestroy();
     }
@@ -376,4 +364,3 @@ public class MainActivity extends AppCompatActivity {
         }
     }
 }
-
