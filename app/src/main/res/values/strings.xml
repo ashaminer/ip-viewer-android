@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">IP Viewer</string>
+    <string name="load_error">صفحه بارگذاری نشد. لطفاً اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.</string>
+</resources>
