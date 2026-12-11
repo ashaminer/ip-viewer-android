@@ -60,6 +60,8 @@ public class MainActivity extends AppCompatActivity {
             errorText.setVisibility(View.GONE);
             webView.reload();
         });
+        webView.getViewTreeObserver().addOnScrollChangedListener(() ->
+                swipeRefresh.setEnabled(webView.getScrollY() == 0));
 
         webView.setWebViewClient(new WebViewClient() {
             @Override
